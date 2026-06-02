@@ -1,0 +1,16 @@
+cold_chain:
+  temp_min: 2.0
+  temp_max: 8.0
+  exceed_window_minutes: 10
+  max_traces_display: 50
+
+simulator:
+  num_refrigerators: 3
+  num_bags: 100
+  num_dispenses: 50
+  start_date: "2024-01-01"
+  end_date: "2024-01-31"
+  abnormal_fridge_ratio: 0.2
+
+db_path: data/blood_trace.db
+output_format: rich

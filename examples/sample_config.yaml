@@ -1,0 +1,17 @@
+# 示例配置：少量数据快速验证
+cold_chain:
+  temp_min: 2.0
+  temp_max: 8.0
+  exceed_window_minutes: 10
+  max_traces_display: 20
+
+simulator:
+  num_refrigerators: 2
+  num_bags: 20
+  num_dispenses: 10
+  start_date: "2024-01-01"
+  end_date: "2024-01-07"
+  abnormal_fridge_ratio: 0.3
+
+db_path: data/sample_trace.db
+output_format: rich
